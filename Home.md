@@ -6,4 +6,4 @@
 
 # Design Mock-Ups
 
-* Main Page
+* [Mock Ups](https://github.com/Hampshire-Scouts-Rifle-Club/nationals-online-entry/wiki/Mock-Ups/)
