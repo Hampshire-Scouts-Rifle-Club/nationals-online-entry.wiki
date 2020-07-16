@@ -9,14 +9,14 @@
 
 ### Adding a shooter
 
-<img src="Add-Shooter.jpg" width="400"/>
+<img src="images/Add-Shooter.jpg" width="400"/>
 
-<img src="Events.jpg" width="400"/>
+<img src="images/Events.jpg" width="400"/>
 
 ## The main screen populated with shooters
 
-<img src="Shooters-Populated.jpg" width="400"/>
+<img src="images/Shooters-Populated.jpg" width="400"/>
 
 ## Booking a Camping Space
 
-<img src="Camping.jpg" width="400"/>
+<img src="images/Camping.jpg" width="400"/>
