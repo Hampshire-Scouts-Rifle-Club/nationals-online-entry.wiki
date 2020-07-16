@@ -1,10 +1,27 @@
-_This is the summary of the aims of the project that was sent out to the Hampshire Scouts Rifle Club management._
+_**Making the scout nationals easy to enter, easy to organise and easy to run.**_
 
-...
+# Design goals
 
-My aim in all of this is to make the scout nationals easy to enter, easy to organise and easy to run.
+Based on the user research described below these are design goals for this project:
+
+* Make an online entry system for the Scout National Rifle Championship
+* It should feed directly into the squadding and scoring system
+* There should be a single point of truth for the entries. A master entry list, not different versions on different computers
+* Avoid paper where possible
+* Handle the leader not knowing, or having, everything when they enter
+* Lead people to success and away from failure. So make it easy and obvious to do a correct entry and hard to do an incorrect one
+* Help people new to the competition, and to the terminology and rules
+* Capture all the camping details
+* Capture all the adult details for DBS purposes
+* Be GDPR compliant
+
+# Background
+
+_This is from a summary sent to the Hampshire Scouts Rifle Club management in December 2019._
 
 For the last couple of months I've been listening and observing, finding out how the nationals is run and the experience of entering and attending. Seeing what works well and where there are opportunities for improvements. I've talked to Jess Burridge, John Dohoo and Andrew Scrolin about what it takes to successfully organise and run the nationals. Doug Pepper, Alan Herbert and Jon Culshaw have told me their experience of entering teams into the nationals. I've spoken to Stephen Batchelor, Roger Monksummers, Andrew Travell and Terry Metcalf to capture their thoughts.
+
+## Main Elements
 
 I see these main elements to the information architecture of the nationals:
 
@@ -13,17 +30,25 @@ I see these main elements to the information architecture of the nationals:
 * Scoring
 * Results
 
-The entry system is where I see we have the most to gain, that is where the entrants see the biggest issues and there is the largest administrative effort. That is the main focus of the proposal I hope to have with you soon.
+### Entry
 
-The results of the squadding works well. The shooters are slotted in well and they value the flexibility to change their slots where needed. The process of coming up with the squadding is a problem. John Dohoo tells me he spends twenty full days to come up with it, and the effort required forces an early deadline, and that causes stress in the entry system and organisation. I'll be proposing a way to automate this while still maintaining its flexibility.
+The entry system is where I see we have the most to gain, that is where the entrants see the biggest issues and there is the largest administrative effort. 
+
+### Squadding
+
+The results of the squadding works well. The shooters are slotted in well and they value the flexibility to change their slots where needed. The process of coming up with the squadding is a problem. John Dohoo tells me he spends twenty full days to come up with it, and the effort required forces an early deadline, and that causes stress in the entry system and organisation. 
+
+### Scoring
 
 The scoring works well. I can see some updates to make it easier for new people to come in, and to reduce the chance of entry and transcription errors. My main concern would be about resilience. The current system relies on one man and one computer, which is more risk exposure than I'd like. 
 
+### Results
+
 For the results the competitors would like screens with live results and leaderboards.
 
-As a quick peek, here is what I've heard about the entry system, and from this my design goals for an online entry system.
+# User Research 
 
-# The Entry System
+## The Entry System
 
 What the people who enter say:
 
@@ -70,16 +95,4 @@ What other people say
 * We want to validate in the application process, the paper version stops this
 * It would be good to give feedback on the cost per entry as it is being filled in
 
-## Design goals
 
-Based on the comments I received I worked to these design goals:
-
-* Make an online entry system that feeds directly into the squadding and scoring system
-* There should be a single point of truth for the entries. A master entry list, not different versions on different computers
-* Avoid paper where possible
-* Handle the leader not knowing, or having, everything when they enter
-* Lead people to success and away from failure. So make it easy and obvious to do a correct entry and hard to do an incorrect one
-* Help people new to the competition, and to the terminology and rules
-* Capture all the camping details
-* Capture all the adult details for DBS purposes
-* Be GDPR compliant
