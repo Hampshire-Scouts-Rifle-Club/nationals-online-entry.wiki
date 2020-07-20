@@ -20,7 +20,7 @@ When you go through the [Tic Tac Toe tutorial](https://reactjs.org/tutorial/tuto
 
 Typescript is javascript, but better. It allows you to use the latest javascript and will still work on old browsers. It adds the ability use types and makes the tool support a lot better. When we use typescript our tools can suggest completions better, and highlight errors before we run the code. That's why we use typescript on this project.
 
-React is great, but since it was released in 2015 they found some things could be better. They now recommend not using classes that extend React.Component and that we should use a feature called hooks for implementing state. 
+React is great, but since it was released in 2015 they found some things could be better. There were pain points that came about from using classes that extended React.Component, so now they recommend we don't and that we should use a feature called hooks for implementing state. 
 
 If you take React tutorial until you have it working, but not yet added the optional time travel feature, then follow along as I describe the simple changes to convert it to using modern React and typescript. As you'll find in the scout nationals code base.
 
